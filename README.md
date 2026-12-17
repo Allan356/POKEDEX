@@ -1,1 +1,1 @@
-# Pokedex 100 pokemon "https://pokeapi.co/api/v2/pokemon/"
+# Pokedex 100 pokemon 
