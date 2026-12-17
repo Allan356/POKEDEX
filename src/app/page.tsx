@@ -21,10 +21,12 @@ export default async function Home() {
 
     return (
         <main className="pokemon-list">
-            <h1>Pokédex</h1>
-            <p className="description">
-                Découvrez les 100 premiers Pokémon et explorez leurs univers.
-            </p>
+            <header>
+                <h1>Pokédex</h1>
+                <p className="description">
+                    Découvrez les 100 premiers Pokémon et explorez leurs univers.
+                </p>
+            </header>
 
             {pokemons.map((pokemon) => (
                 <div key={pokemon.id} className="pokemon-card">
