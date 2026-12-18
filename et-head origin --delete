@@ -1,0 +1,12 @@
+[33m7b90a46e[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m feat: créer une page pour chaque Pokémon
+[33m8e6027c1[m feat: ajouter la recherche de Pokémon
+[33m32599190[m feat: ajouter la barre de recherche au Pokédex
+[33m894f561f[m style: ajuster le positionnement du titre et de la description
+[33mdf8091cf[m feat: mettre en forme la page d'accueil du Pokedex
+[33ma2e4e5ec[m feat: afficher les 100 premiers Pokémon avec leurs images
+[33me2205c2b[m chore: migrer le projet de Vite vers Next.js
+[33m248ae08a[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m probleme resolu
+[33mae3ff912[m card and list
+[33mc57b7468[m card
+[33mb582c0c9[m deuxieme commit
+[33m8d5a9643[m first
