@@ -1,3 +1,6 @@
+
+import PokemonSearch from "./components/pokementSearch";
+
 const url = "https://pokeapi.co/api/v2/pokemon/?limit=100";
 
 export default async function Home() {
@@ -22,27 +25,15 @@ export default async function Home() {
     return (
         <main>
             <header className="header-container">
-                <h1>Pokédex</h1>
-                <p className="description">
-                    Découvrez les 100 premiers Pokémon et explorez leurs univers.
-                </p>
-
-                <div className="search-container">
-                    <input
-                        type="text"
-                        placeholder="Rechercher un Pokémon..."
-                    />
+                <div className="page-header">
+                    <h1>Pokédex</h1>
+                    <p className="description">
+                        Découvrez les 100 premiers Pokémon et explorez leurs univers.
+                    </p>
                 </div>
+
             </header>
-            <div className="pokemon-list">
-                {pokemons.map((pokemon) => (
-                    <div key={pokemon.id} className="pokemon-card">
-                        <img src={pokemon.image} alt={pokemon.name} />
-                        <p>#{pokemon.id}</p>
-                        <p>{pokemon.name}</p>
-                    </div>
-                ))}
-            </div>
+            <PokemonSearch pokemons={pokemons} />
         </main>
     );
 }
